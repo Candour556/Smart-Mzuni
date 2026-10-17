@@ -1,0 +1,713 @@
+2026-09-12 23:44:21:4421 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:36:4436 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:37:4437 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:39:4439 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:39:4439 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:40:4440 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:41:4441 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:42:4442 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:43:4443 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:43:4443 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:43:4443 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:43:4443 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:44:4444 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:44:4444 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:45:4445 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-09-12 23:44:46:4446 ERROR  : Authentication error during login
+SQLITE_ERROR: no such column: u.email
+{
+  "registration_number": "STU001"
+}
+2026-10-02 08:28:29:2829 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "1"
+}
+2026-10-02 08:28:29:2829 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/1",
+  "userId": 7
+}
+2026-10-02 08:28:34:2834 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "1"
+}
+2026-10-02 08:28:34:2834 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/1",
+  "userId": 7
+}
+2026-10-02 20:38:17:3817 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:17:3817 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:23:3823 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:23:3823 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:24:3824 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:24:3824 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:24:3824 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:24:3824 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:24:3824 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:24:3824 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:25:3825 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:25:3825 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:25:3825 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:25:3825 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:25:3825 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:25:3825 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:25:3825 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:25:3825 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:26:3826 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:26:3826 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:26:3826 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:26:3826 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:26:3826 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:26:3826 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:26:3826 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:26:3826 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:27:3827 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:27:3827 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:27:3827 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:27:3827 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:27:3827 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:27:3827 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:27:3827 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:27:3827 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:28:3828 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:28:3828 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:28:3828 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:28:3828 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:28:3828 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:28:3828 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:28:3828 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:29:3829 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:29:3829 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-02 20:38:29:3829 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-02 20:38:34:3834 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "1"
+}
+2026-10-02 20:38:34:3834 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/1",
+  "userId": 7
+}
+2026-10-03 07:38:07:387 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-03 07:38:07:387 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-03 07:38:11:3811 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-03 07:38:11:3811 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-03 07:38:14:3814 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "1"
+}
+2026-10-03 07:38:14:3814 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/1",
+  "userId": 7
+}
+2026-10-03 07:38:32:3832 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/1",
+  "userId": 7
+}
+2026-10-03 07:38:36:3836 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/2",
+  "userId": 7
+}
+2026-10-03 08:13:24:1324 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-03 08:13:24:1324 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-04 12:44:23:4423 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-04 12:44:23:4423 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-04 12:44:28:4428 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "1"
+}
+2026-10-04 12:44:28:4428 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/1",
+  "userId": 7
+}
+2026-10-04 12:44:36:4436 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/1",
+  "userId": 7
+}
+2026-10-04 12:44:39:4439 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/2",
+  "userId": 7
+}
+2026-10-04 12:48:00:480 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-04 12:48:00:480 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeFaculty (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/facultyController.js:140:58)
+{
+  "method": "DELETE",
+  "url": "/faculties/2",
+  "userId": 7
+}
+2026-10-04 12:50:39:5039 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/2",
+  "userId": 7
+}
+2026-10-04 12:50:44:5044 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/1",
+  "userId": 7
+}
+2026-10-04 12:53:45:5345 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-04 12:53:45:5345 ERROR  : Error deleting faculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2",
+  "error_code": "SQLITE_CONSTRAINT"
+}
+2026-10-04 12:53:56:5356 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/1",
+  "userId": 7
+}
+2026-10-04 12:53:58:5358 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/1",
+  "userId": 7
+}
+2026-10-04 12:54:03:543 ERROR  : Unhandled error: id is not defined
+ReferenceError: id is not defined
+    at removeProgramme (file:///D:/Projects/Smart%20Mzuni/backend/src/controllers/programmeController.js:155:62)
+{
+  "method": "DELETE",
+  "url": "/programmes/2",
+  "userId": 7
+}
+2026-10-04 12:54:31:5431 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-04 12:54:31:5431 ERROR  : Error deleting faculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2",
+  "error_code": "SQLITE_CONSTRAINT"
+}
+2026-10-04 12:57:14:5714 ERROR  : Database error in deleteFaculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2"
+}
+2026-10-04 12:57:14:5714 ERROR  : Error deleting faculty
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "faculty_id": "2",
+  "error_code": "SQLITE_CONSTRAINT"
+}
+2026-10-04 12:57:19:5719 ERROR  : Error deleting programme
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "programme_id": "1",
+  "error_code": "SQLITE_CONSTRAINT"
+}
+2026-10-04 12:58:31:5831 ERROR  : Error deleting programme
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "programme_id": "1",
+  "error_code": "SQLITE_CONSTRAINT"
+}
+2026-10-04 16:20:02:202 ERROR  : Error deleting programme
+SQLITE_CONSTRAINT: FOREIGN KEY constraint failed
+{
+  "programme_id": "1",
+  "error_code": "SQLITE_CONSTRAINT"
+}
+2026-10-06 07:01:30:130 ERROR  : Unhandled error: Unexpected token '"', ""{\n  \"re"... is not valid JSON
+SyntaxError: Unexpected token '"', ""{\n  \"re"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (D:\Projects\Smart Mzuni\backend\node_modules\body-parser\lib\types\json.js:137:10)
+    at parse (D:\Projects\Smart Mzuni\backend\node_modules\body-parser\lib\types\json.js:86:15)
+    at D:\Projects\Smart Mzuni\backend\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at invokeCallback (D:\Projects\Smart Mzuni\backend\node_modules\raw-body\index.js:238:16)
+    at done (D:\Projects\Smart Mzuni\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\Projects\Smart Mzuni\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1729:12)
+{
+  "method": "POST",
+  "url": "/auth/login",
+  "userId": null
+}
+2026-10-06 07:02:14:214 ERROR  : Unhandled error: Unexpected token '"', ""{\n  \"re"... is not valid JSON
+SyntaxError: Unexpected token '"', ""{\n  \"re"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (D:\Projects\Smart Mzuni\backend\node_modules\body-parser\lib\types\json.js:137:10)
+    at parse (D:\Projects\Smart Mzuni\backend\node_modules\body-parser\lib\types\json.js:86:15)
+    at D:\Projects\Smart Mzuni\backend\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at invokeCallback (D:\Projects\Smart Mzuni\backend\node_modules\raw-body\index.js:238:16)
+    at done (D:\Projects\Smart Mzuni\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\Projects\Smart Mzuni\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1729:12)
+{
+  "method": "POST",
+  "url": "/auth/login",
+  "userId": null
+}
+2026-10-06 13:48:32:4832 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:48:32:4832 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:48:35:4835 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:48:35:4835 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:48:57:4857 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:48:57:4857 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:49:02:492 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:49:02:492 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:49:04:494 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
+2026-10-06 13:49:04:494 ERROR  : Error fetching notices
+SQLITE_ERROR: near "(": syntax error
+{
+  "user_id": 12,
+  "role_name": "SRC Member"
+}
